@@ -1,0 +1,6 @@
+{
+  "name": "تسکی",
+  "description": "بازار سپردن کار و کسب درآمد برای تسک‌های آنلاین، حضوری و ترکیبی با توافق روشن، وضعیت مستقل اجرا و تسویه و شفافیت کارمزد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
